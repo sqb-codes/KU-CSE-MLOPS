@@ -1,0 +1,5 @@
+python -m pytest -q     # → 25 passed
+python train.py         # → comparison table, test metrics, "Model NOT registered"
+mlflow ui --backend-store-uri sqlite:///mlflow.db --port 5000
+python -m src.model_registry register    # optional, manual
+python -m src.model_registry promote --version 1

@@ -1,0 +1,44 @@
+{
+  "simulated": true,
+  "description": "SIMULATED retraining batches created by randomly re-partitioning the static IBM Telco Customer Churn dataset. They are NOT real future or incoming customer data and contain no real time ordering or drift.",
+  "source_file": "Telco-Customer-Churn.csv",
+  "source_records": 7043,
+  "random_seed": 42,
+  "split_method": "two-stage stratified train_test_split on 'Churn' (seeds 42 and 43)",
+  "partition_fractions": {
+    "historical": 0.7,
+    "batch_001": 0.15,
+    "batch_002": 0.15
+  },
+  "preprocessing_applied": false,
+  "created_at_utc": "2026-11-17T04:55:38.410903+00:00",
+  "partitions": {
+    "historical": {
+      "file": "historical.csv",
+      "records": 4930,
+      "share_of_total": 0.7,
+      "churn_yes": 1308,
+      "churn_no": 3622,
+      "churn_rate": 0.2653,
+      "sha256": "3a6a2847c410366c831b0d60b73e344354e6dc0f058e57d2e03ae1e700ec2dc9"
+    },
+    "batch_001": {
+      "file": "batch_001.csv",
+      "records": 1056,
+      "share_of_total": 0.1499,
+      "churn_yes": 280,
+      "churn_no": 776,
+      "churn_rate": 0.2652,
+      "sha256": "528b5e1a7460cb41c07e65dd806ac8b06a93b6413d669b861fc20ef4f16c6291"
+    },
+    "batch_002": {
+      "file": "batch_002.csv",
+      "records": 1057,
+      "share_of_total": 0.1501,
+      "churn_yes": 281,
+      "churn_no": 776,
+      "churn_rate": 0.2658,
+      "sha256": "7a49d443a40c140d3d9d6447957e1e15264f718faf169d24fe3edec38829a5bd"
+    }
+  }
+}

@@ -1,0 +1,23 @@
+{
+    "data_note": "Simulated batches partitioned from the IBM Telco Customer Churn historical dataset.",
+    "evaluation_batch": "batch_002.csv",
+    "baseline_metrics": {
+        "accuracy": 0.8022705771050141,
+        "precision": 0.6714285714285714,
+        "recall": 0.501779359430605,
+        "f1": 0.5743380855397149,
+        "roc_auc": 0.8395458047474043
+    },
+    "candidate_metrics": {
+        "accuracy": 0.8098391674550615,
+        "precision": 0.6834862385321101,
+        "recall": 0.5302491103202847,
+        "f1": 0.5971943887775552,
+        "roc_auc": 0.8425679641926843
+    },
+    "quality_gate": {
+        "roc_auc_passed": true,
+        "f1_passed": true,
+        "candidate_approved": true
+    }
+}

@@ -1,0 +1,77 @@
+{
+  "selected_model": "gradient_boosting",
+  "trained_at_utc": "2026-11-17T04:21:25.499456+00:00",
+  "selection_rule": "max val_roc_auc, tie-breaker val_f1",
+  "validation_metrics": {
+    "logistic_regression": {
+      "accuracy": 0.8058712121212122,
+      "precision": 0.6459143968871596,
+      "recall": 0.5928571428571429,
+      "f1": 0.6182495344506518,
+      "roc_auc": 0.8453124999999999
+    },
+    "random_forest": {
+      "accuracy": 0.7926136363636364,
+      "precision": 0.6367713004484304,
+      "recall": 0.5071428571428571,
+      "f1": 0.5646123260437376,
+      "roc_auc": 0.8398541053019146
+    },
+    "gradient_boosting": {
+      "accuracy": 0.8011363636363636,
+      "precision": 0.65625,
+      "recall": 0.525,
+      "f1": 0.5833333333333334,
+      "roc_auc": 0.8478691089837996
+    }
+  },
+  "test_metrics": {
+    "accuracy": 0.7899716177861873,
+    "precision": 0.6439024390243903,
+    "recall": 0.4697508896797153,
+    "f1": 0.5432098765432098,
+    "roc_auc": 0.8342650511795136
+  },
+  "test_confusion_matrix": [
+    [
+      703,
+      73
+    ],
+    [
+      149,
+      132
+    ]
+  ],
+  "feature_columns": [
+    "gender",
+    "SeniorCitizen",
+    "Partner",
+    "Dependents",
+    "tenure",
+    "PhoneService",
+    "MultipleLines",
+    "InternetService",
+    "OnlineSecurity",
+    "OnlineBackup",
+    "DeviceProtection",
+    "TechSupport",
+    "StreamingTV",
+    "StreamingMovies",
+    "Contract",
+    "PaperlessBilling",
+    "PaymentMethod",
+    "MonthlyCharges",
+    "TotalCharges"
+  ],
+  "split_sizes": {
+    "train": 4930,
+    "val": 1056,
+    "test": 1057
+  },
+  "random_state": 42,
+  "sklearn_version": "1.9.1",
+  "mlflow_run_id": "0ebba8b66a244f839a2c4e141d81f3f4",
+  "mlflow_model_uri": "models:/m-561b77c8732248e28ea065890acbd66f",
+  "mlflow_experiment": "customer-churn-training",
+  "model_path": "/Users/ravikanttyagi/Documents/2026_OddSem/KIET/CS/customer-churn-mlops/models/churn_pipeline.joblib"
+}
