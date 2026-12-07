@@ -1,0 +1,28 @@
+Shipping Policy
+
+1. Shipping destinations
+Orders can be shipped to addresses in the countries and regions available at checkout. The customer is responsible for providing a complete and accurate delivery address.
+
+2. Order processing
+Orders are typically processed within 1–2 business days after payment is confirmed. Processing excludes weekends and public holidays. Orders placed after the daily cutoff may be processed on the next business day.
+
+3. Delivery estimates
+Standard shipping typically takes 3–7 business days after dispatch. Express shipping typically takes 1–3 business days after dispatch. These are estimates, not guarantees; delays may occur during peak periods, due to weather, or because of carrier disruptions.
+
+4. Shipping charges and duties
+Shipping charges are calculated at checkout based on the delivery address, package, and selected service. Applicable taxes and import duties are shown at checkout when available. Otherwise, the recipient may be responsible for import charges assessed upon delivery.
+
+5. Shipment tracking
+When an order ships, we send a confirmation email with a tracking link when tracking is available. Tracking details may take up to 24 hours to appear. Customers can use the link to check shipment progress.
+
+6. Delayed or missing deliveries
+If an order has not arrived by the end of its estimated delivery window, customers should check tracking and contact customer support with their order number. We will help investigate with the carrier. A delivery scan may indicate that the package was left in a safe place or with a neighbor.
+
+7. Damaged, incorrect, or incomplete orders
+Customers should contact customer support promptly if an order arrives damaged, incorrect, or incomplete. Include the order number and, for damage or incorrect items, clear photos of the package and its contents. Support will review the report and explain the available resolution.
+
+8. Address changes and cancellations
+Contact customer support as soon as possible to request an address change or cancellation. Requests cannot be guaranteed once an order is being processed or has been handed to the carrier. If an inaccurate address prevents delivery, additional shipping charges may apply to reship the order.
+
+9. Split shipments
+Items in one order may ship separately when they have different fulfillment requirements or are stored at different locations. Each package may have a separate tracking link and delivery estimate.
