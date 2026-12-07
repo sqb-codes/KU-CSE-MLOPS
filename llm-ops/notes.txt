@@ -1,0 +1,68 @@
+LLMOps
+- engineering discipline of building, deploying, monitoring, evaluation and continuously improving applications powered by LLMs
+
+MLOps - focuses on managing machine learning lifecycle,
+LLMOps extends that lifecycle to applications involving LLMs, prompts, RAG, agents, embeddings, model APIs
+
+Expectations from LLMOps:
+- Build production-ready LLM applications using APIs, open-source models, RAG
+- Version and manage prompts, datasets, models, 
+- Evaluate LLM outputs for correctness, relevance, hallucination and safety
+- Deploy LLM applications using Docker, AWS, Kubernetes
+- Monitor latency, token usage, costs, error and user feedback
+- Security controls, guardrails, data privacy protection
+- Automate evaluation, deployment, and model or prompt through CI/CD
+- Build and Operate LLM-Powered agents and multi-step workflows
+
+LLMOps lifecycle and architecture
+1. Build - Data, Prompts, Models, RAG, Agents
+2. Test and evaluate - Datasets, Quality metrics, Safety, Regression test
+3. Deploy - CI/CD, Docker, Cloud, Kubernetes, API gateway
+4. Monitor and Improve - Traces, Quality, Latecy, Cost
+5. Continuous Improvement - Fix failures, Re-evaluate, Improve prompts
+
+
+Projects
+Beginner:
+Production ready LLM API:
+- Build a FastAPI application that uses LLM to summarise docs, classify requests and generate structured responses
+Skills: Pydantic, API validation, retries, rate limiting, token usage logging, Docker
+
+Intermediate:
+Enterprise RAG Knowledge Assistant
+- Create a chatbot that answer questions from company documents with citations and source references
+Skills: Ingestion pipeline, chunking, embeddings, vector DB, retrieval eval, access control
+
+LLM Evaluation and Observability Platform
+- Build an evaluation pipeline that compares prompts and model versions, track failures and produce quality and cost reports
+Skills: Langfuse, MLFlow, Ragas, evaluation datasets, trackes, token counting
+
+Advanced:
+Agentic Customer Support Copilot
+- Build an agent that searches a Knowledge base, checks order information, prepares a reponse and esclate complex cases for human approval
+Skills: LangGraph, Tool calling, State management, retries, human-in-the-loop, agent tracing and tool failure recovery
+
+
+Production:
+LLMOps Platform on AWS
+- Deploy an LLM application with automated evaluation, staged releases, monitoring, Security controls and rollback
+Skills: AWS ECS, EKS, ECR, S3, CI/CD, Terraform, Promethues, Grafana
+
+
+==============================
+
+AI Support Copilot
+- User asks a question about a product or service, and the application retrieves relevant information from a Knowledge base and generates an answer with citations
+- We will integrate LLMOps Capabilities: evaluation, tracing, prompt versioning, cost tracing, testing and deployment
+
+Tech Stack:
+Programming - Python
+UI - Streamlit
+LLM - Gemini API
+RAG Framework - LangChain
+Vector Database - FAISS
+Evaluation - Ragas + Pytest
+Observability - Langfuse
+Containerization - Docker
+Version Control - GitHub
+
